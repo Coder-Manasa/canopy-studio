@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+
+inspect_*.py
+*_report.txt
+tent_report.txt
+panel_positions.txt
+uv_report.txt
