@@ -1,5 +1,5 @@
 ﻿Canopy Studio – Interactive Product Configurator
-
+live demo: https://canopy-studio-rj6u.vercel.app/
 Canopy Studio is a web-based product configurator for customizing canopy tents. It provides an interactive 2D design editor and a synchronized 3D preview, allowing customers to personalize individual tent panels and review their configuration before placing an order.
 
 
